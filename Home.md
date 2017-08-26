@@ -3,7 +3,7 @@
 
 * Proje, **Alpha** etiketi ile **%25**'lik kısmı tamamlandığında yayınlanacaktır.
 * _Stellaris Türkçe Moduna, çeviri hususunda Github üzerinden herkes katkıda bulunabilir._
-* _Proye katkı sağlamadan önce aşağıda belirtilen konulara bir göz atmanızda fayda olacaktır._
+* _Projeye katkı sağlamadan önce aşağıda belirtilen başlıklara bir göz atmanızda fayda olacaktır._
 
 ## Nasıl Katkıda Bulunabilirim?
 * Açık ve detaylı bir şekilde Türkçe lokalizasyon klavuzları; stiller, sözcükler, öbekler oluşturun, güncelleyin ve bakım yapın.
@@ -14,9 +14,8 @@
 * Tüm proje boyunca Türkçeleştirilmiş varlıkların tutarlılığını ve kalitesini koruyun.
 
 ## Katkı Sağlayacak Kişilerde Beklenen Özellikler
-* Daha önce bu tarz bir lokalizasyon projesinde çalışmış olmak.
-* En az Intermediate (B2) seviye İngilizce bilgisine sahip olmak.
-* Github veya benzeri bilgisayar destekli çeviri araçları ve sistemleri ile ilgili deneyim.
+* En az Pre-Intermediate (B1) seviye İngilizce bilgisine sahip olmak.
+* Github veya benzeri bilgisayar destekli çeviri araçları ve sistemleri ile ilgili deneyim yada uyum sağlayabilmek.
 * Video oyunlarına derin bir ilgi; fantastik ve bilimkurgu elementlerine karşı tutku.
 * Dillere ve çeviriye karşı ilgi.
 * Ayrıntıya karşı büyük bir dikkat ve disiplin.
