@@ -23,11 +23,10 @@
 * Kaliteye yönelik sarsılmaz taahhüt.
 
 ## Github Proje Kuralları
-* **Issues** bölümü sorunları, bugları, hataları, değişiklik isteklerini vb. konuları izlemek için kullanılmalı.
-* **Pull Requests** bölümü aynı dosyalardaki iki farklı çevirileri karşılaştırmak ve tartışmak amacıyla kullanılmalı.
+* **Issues** bölümü sorunları, bugları, hataları, ve değişiklik isteklerini vb. konuları izlemek için kullanılmalı.
+* **Pull Requests** bölümü aynı dosyalardaki iki farklı çevirileri karşılaştırmak, yapılan değişiklikler sonucunda _onay beklemek_ ve tartışmak amacıyla kullanılmalı.
 * **Wiki** bölümü kullanıcılar için sadece incelemeye açıktır, değişiklik yapılmamalı.
-* Her kullanıcı kendine özel bir _Branch_ açarak, dosya düzenlemelerini bahsi geçen _Branch_ üzerinden yapmalı. 
-* **Master** _Branch_ yalnızca proje yöneticisi tarafından kullanılmalı.
-* Dosyalarda yapılan değişikliklerden sonra uygun bir **Summary** ve tutarlı bir **Description** yazılmalı.
+* Her kullanıcı kendine özel bir _Branch_ açarak, dosya düzenlemelerini bahsi geçen _Branch_ üzerinden yapmalı. Her kullanıcı yalnızca bir _Branch_ kullanmalı. **Master** _Branch_ yalnızca proje yöneticisi tarafından kullanılmalı.
+* Dosyalarda yapılan değişikliklerden sonra uygun bir **Summary** ve tutarlı bir **Description** yazılmalı. Bu işlem sadece _İngilizce_ olarak yapılmalı. Değişiklik sonrası **Pull Request** açılmalı.
 * Halihazırda bulunan dosyaları düzenlemek dışında farklı bir dosya - _geçerli bir sebep olmadığı sürece_ - yüklenmemeli.
 * Herhangi bir kuralı birden fazla bozmak projeden _uzaklaştırılmak_ ile sonuçlanabilir.
