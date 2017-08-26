@@ -17,7 +17,7 @@
 * Daha önce bu tarz bir lokalizasyon projesinde çalışmış olmak.
 * En az Intermediate (B2) seviye İngilizce bilgisine sahip olmak.
 * Github veya benzeri bilgisayar destekli çeviri araçları ve sistemleri ile ilgili deneyim.
-* Video oyunlarına derin bir ilgi; fantastik ve bilimkurgu elementlerine karşı tutku. _Stellaris'i tecrübe etmiş._
+* Video oyunlarına derin bir ilgi; fantastik ve bilimkurgu elementlerine karşı tutku.
 * Dillere ve çeviriye karşı ilgi.
 * Ayrıntıya karşı büyük bir dikkat ve disiplin.
 * Kaliteye yönelik sarsılmaz taahhüt.
