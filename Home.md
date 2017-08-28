@@ -2,7 +2,7 @@
 **Stellaris Türkçe Modu** yakında **Alpha** olarak **Bradbury v1.7.4** versiyonuna uyumlu bir şekilde yayınlanacaktır.
 
 * Proje, **Alpha** etiketi ile **%25**'lik kısmı tamamlandığında yayınlanacaktır.
-* **[Çeviri Durumu](http://bit.ly/stellaris-turkce-analiz)**: % 1,03
+* **[Çeviri Durumu](http://bit.ly/stellaris-turkce-analiz)**: % 1,28
 * _Stellaris Türkçe Moduna, çeviri hususunda Github üzerinden herkes katkıda bulunabilir._
 * _Projeye katkı sağlamadan önce aşağıda belirtilen başlıklara bir göz atmanızda fayda olacaktır._
 
