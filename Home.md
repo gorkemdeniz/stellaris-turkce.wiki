@@ -1,10 +1,13 @@
 # Stellaris Türkçe Modu
 **Stellaris Türkçe Modu** yakında **Alpha** olarak **Bradbury v1.7.4** versiyonuna uyumlu bir şekilde yayınlanacaktır.
+> [@gorkemdeniz](https://github.com/gorkemdeniz): Ne yazık ki uzun bir süredir Türk/Türkçe Paradox Oyunları Topluluklarında Stellaris ile ilgili devamlılık sağlamış veya tamamlanmış bir Türkçe Lokalizasyon çalışması halen yapılamadı. Konu ile ilgili bir Stellaris hayranı olarak bu projeyi başlattığımı duyuruyor, projeyi sürdürme ve denetleme görevini üstlenmiş bulunuyorum.   
 
-* Proje, **Alpha** etiketi ile **%25**'lik kısmı tamamlandığında yayınlanacaktır.
-* **[Çeviri Durumu](http://bit.ly/stellaris-turkce-analiz)**: % 1,28
-* _Stellaris Türkçe Moduna, çeviri hususunda Github üzerinden herkes katkıda bulunabilir._
-* _Projeye katkı sağlamadan önce aşağıda belirtilen başlıklara bir göz atmanızda fayda olacaktır._
+* Proje, Github platformu üzerinden Açık Kaynaklı olarak herkesin düzenlemesine ve desteğine açık olacaktır. Projeye destek olmak isteyenler Github sitesine kayıt olarak projenin bir kopyasını bilgisayarına kuracak şekilde Lokalizasyon dosyalarını çevirerek projeye katkıda bulunabilir.   
+* Oyunu ve projeyi takip eden oyuncular, aktif bir çeviri yapmasalar bile çeviri sürecini yakından izleyebilir, sürekli güncellenen çeviri dosyalarını test amacıyla her an indirebilir, halihazırda yapılmış olan çevirileri eleştirebilir, öneri sunabilir ve böylece her manada projenin kalitesini yükseltmemize katkıda bulunabilir.   
+* Proje sürecinde kaliteyi korumak amacıyla bir takım ortak lokalizasyon kuralları dışında, katkıda bulunanlar için zorunluluk ve süreklilik şartı yoktur. Bu sayede projeye çok geniş bir kitle uygun olduğu sürece her zaman katkıda bulunabilir.
+
+* **[Lokalizasyon Durumu](http://bit.ly/stellaris-turkce-analiz)**: % 1,28
+* Projenin **Discord** kanalı: https://discord.gg/6g6XrfS
 
 ## Nasıl Katkıda Bulunabilirim?
 * Açık ve detaylı bir şekilde Türkçe lokalizasyon klavuzları; stiller, sözcükler, öbekler oluşturun, güncelleyin ve bakım yapın.
@@ -16,11 +19,24 @@
 
 ## Katkı Sağlayacak Kişilerde Beklenen Özellikler
 * En az Pre-Intermediate (B1) seviye İngilizce bilgisine sahip olmak.
-* Github veya benzeri bilgisayar destekli çeviri araçları ve sistemleri ile ilgili deneyim yada uyum sağlayabilmek.
+* Github veya benzeri bilgisayar destekli çeviri araçları ve sistemleri ile ilgili deneyim yada uyum sağlayabilme.
 * Video oyunlarına derin bir ilgi; fantastik ve bilimkurgu elementlerine karşı tutku.
 * Dillere ve çeviriye karşı ilgi.
 * Ayrıntıya karşı büyük bir dikkat ve disiplin.
 * Kaliteye yönelik sarsılmaz taahhüt.
+
+## Github'da Yeni Olanlar İçin Kullanma Talimatları
+
+* Öncelikle Github sitesinden üyelik almanız gerekiyor.
+* Üyelik işlemi tamamlandıktan sonra [Github Desktop](https://desktop.github.com/) programını indirin.
+* Proje sayfası üzerinden Code sekmesine geçin ve **Clone or Download** tuşunu kullanarak, **Open in Desktop** yapın.
+* Bu adımlardan sonra Projenin bir kopyası bilgisayarına inmiş olacak ve artık hazırsınız.
+* Lokalizasyon dosyalarını düzenlemek için bir dosya editörü edinmelisiniz. ([Notepad++](https://notepad-plus-plus.org/download/v7.5.html) veya [Atom](https://atom.io/) önerilir)
+* Bir dosyayı düzenlemeden hemen önce **Github Desktop**'a giriş yapıp **Fetch Origin** tuşunu kullanın, böylece en güncel proje dosyalarının bir kopyası bilgisayarınız ve Github serveri arasında eşitlenmiş olur.
+* Projeye başlayan her kişi kendine özel bir _Branch_ açmak zorundadır. Yeni bir Branch açmak için **Github Desktop > Branch** sekmesini kullanın. Branch açmadan, dosyalarda yaptığınız değişiklikleri yükleyemezsiniz.
+* Bir dosyayı düzenledikten sonra, **Github Desktop** yoluyla size özel _Branch_'ı seçerek **Commit** tuşuyla yaptığınız değişikleri Projenin sayfasına yükleyebilirsiniz. Daha sonra siteden _Code_ bölümüne gelerek açtığınız _Branch_ ve yaptığınız değişiklik ile ilgili _Pull Request_ konusu açmanız gerekiyor.
+* Bu talimatların tümünü inceledikten sonra **Proje Kurallarına**'da göz atmanızı öneririm.
+* Ayrıca aklınıza takılan bir soru olur ise **Discord** kanalından _Proje Yöneticisi_ ile iletişime geçmekten çekinmeyin.
 
 ## Github Proje Kuralları
 * **Issues** bölümü sorunları, bugları, hataları, ve değişiklik isteklerini vb. konuları izlemek için kullanılmalı.
@@ -29,4 +45,5 @@
 * Her kullanıcı kendine özel bir _Branch_ açarak, dosya düzenlemelerini bahsi geçen _Branch_ üzerinden yapmalı. Her kullanıcı yalnızca bir _Branch_ kullanmalı. **Master** _Branch_ yalnızca proje yöneticisi tarafından kullanılmalı.
 * Dosyalarda yapılan değişikliklerden sonra uygun bir **Summary** ve tutarlı bir **Description** yazılmalı. Bu işlem _İngilizce_ veya _Türkçe_ olarak yapılmalı. Değişiklik sonrası **Pull Request** açılmalı.
 * Halihazırda bulunan dosyaları düzenlemek dışında farklı bir dosya - _geçerli bir sebep olmadığı sürece_ - yüklenmemeli.
-* Herhangi bir kuralı birden fazla bozmak projeden _uzaklaştırılmak_ ile sonuçlanabilir.
+* Projeye en az %1 oranında katkı sağlayan herkese Collaborator yetkileri verilecektir.
+* Herhangi bir kuralı birden fazla bozmak - vandalizm, projeden _uzaklaştırılmak_ ile sonuçlanabilir.
