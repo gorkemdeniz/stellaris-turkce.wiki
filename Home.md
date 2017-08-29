@@ -35,6 +35,7 @@
 * Bir dosyayı düzenlemeden hemen önce **Github Desktop**'a giriş yapıp **Fetch Origin** tuşunu kullanın, böylece en güncel proje dosyalarının bir kopyası bilgisayarınız ve Github serveri arasında eşitlenmiş olur.
 * Projeye başlayan her kişi kendine özel bir _Branch_ açmak zorundadır. Yeni bir Branch açmak için **Github Desktop > Branch** sekmesini kullanın. Branch açmadan, dosyalarda yaptığınız değişiklikleri yükleyemezsiniz.
 * Bir dosyayı düzenledikten sonra, **Github Desktop** yoluyla size özel _Branch_'ı seçerek **Commit** tuşuyla yaptığınız değişikleri Projenin sayfasına yükleyebilirsiniz. Daha sonra siteden _Code_ bölümüne gelerek açtığınız _Branch_ ve yaptığınız değişiklik ile ilgili _Pull Request_ konusu açmanız gerekiyor.
+* Çeviri yaparken [Sözlük](https://github.com/gorkemdeniz/stellaris-turkce/wiki/S%C3%B6zl%C3%BCk) sayfamızdan yararlanmanız önerilir.
 * Bu talimatların tümünü inceledikten sonra **Proje Kurallarına**'da göz atmanızı öneririm.
 * Ayrıca aklınıza takılan bir soru olur ise **Discord** kanalından _Proje Yöneticisi_ ile iletişime geçmekten çekinmeyin.
 
