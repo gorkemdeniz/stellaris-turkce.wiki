@@ -1,5 +1,6 @@
 # Kelimeler
-* _Burada ki kelimelerden çevirisinde hata olduğunu düşündüğünüz var ise **Issues** bölümüne tartışma açmanız önerilir._
+> _Burada ki kelimelerden çevirisinde hata olduğunu düşündüğünüz var ise **Issues** bölümüne tartışma açmanız önerilir._
+
 * **All:** Tümü
 * **Artificial Intelligence:** Yapay Zeka
 * **AI:** YZ
