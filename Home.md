@@ -7,7 +7,7 @@
 * Proje sürecinde kaliteyi korumak amacıyla bir takım ortak lokalizasyon kuralları dışında, katkıda bulunanlar için zorunluluk ve süreklilik şartı yoktur. Bu sayede projeye çok geniş bir kitle uygun olduğu sürece her zaman katkıda bulunabilir.
 
 * **[Lokalizasyon Durumu](http://bit.ly/stellaris-turkce-analiz)**: % 1,28
-* Projenin **Discord** kanalı: https://discord.gg/6g6XrfS (_Yönetici ile irtibata geçmek amacıyla_)
+* Projenin **Discord** kanalı: https://discord.gg/6g6XrfS (_Ekip ile irtibata geçmek amacıyla_)
 
 ## Nasıl Katkıda Bulunabilirim?
 * Açık ve detaylı bir şekilde Türkçe lokalizasyon klavuzları; stiller, sözcükler, öbekler oluşturun, güncelleyin ve bakım yapın.
