@@ -13,6 +13,9 @@
 * **Egalitarian:** Eşitlikçilik
 * **Food:** Gıda
 * **Faction:** Fraksiyon
+* **Federation Association Status:** Federasyon Birliği Statüsü
+* **FTL:** IDH
+* **Faster Than Light:** Işıktan Daha Hızlı
 * **Habitability:** Yaşanabilirlik
 * **Inhibitor:** Önleyici
 * **League:** Birlik
@@ -21,6 +24,8 @@
 * **Mindless:** Akılsız
 * **Noral Scan:** Nöral Tarama
 * **Non-Aligned League:** Tarafsızlar Birliği	
+* **Non-Aggression Pact:** Saldırmazlık Paktı
+* **Overlord:** Hükümdar
 * **Pacifist:** Barışçılık/Barışçı
 * **Primitives:** İlkel Toplum
 * **Promoted:** Desteklenmiş
