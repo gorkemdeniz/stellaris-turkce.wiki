@@ -8,9 +8,11 @@
 * **Agents:** Aracılar
 * **Authoritarian:** Otoritercilik
 * **Artisan Troupe:** Zanaatkar Topluluğu
+* **Beryllium:** Berilyum
 * **Contact:** Temas
 * **Celestial:** Kutsal
 * **Drone:** Dron
+* **Derelict:** Sahipsiz
 * **Embrace:** Benimseme
 * **Egalitarian:** Eşitlikçilik
 * **Food:** Gıda
@@ -23,11 +25,13 @@
 * **Hallucinogen:** Halüsönojen
 * **Inhibitor:** Önleyici
 * **Infinite Being:** Sonsuz Varlık
+* **Improbable:** Beklenmedik
 * **League:** Birlik
 * **Last Stand:** Son Direniş
 * **Militarism:** Militarizm
 * **Materialism:** Maddecilik
 * **Mindless:** Akılsız
+* **Megastructure:** Megayapı
 * **Noral Scan:** Nöral Tarama
 * **Necropsies:** Nekropsiler
 * **Non-Aligned League:** Tarafsızlar Birliği	
@@ -39,6 +43,7 @@
 * **Promoted:** Desteklenmiş
 * **Pop:** Pop
 * **Purifiers:** Arındırıcılar
+* **Radical:** Radikal
 * **Recruit:** İşe Almak
 * **Retaliatory:** Misilleme
 * **Resettled:** Yeniden yerleştirilmiş
@@ -46,6 +51,7 @@
 * **Spaceport:** Uzayüssü
 * **Spiritualism:** Tinselcilik
 * **Snare:** Tuzak
+* **Synth:** Sentetik
 * **Terraform:** Dünyalaştırma
 * **Tile Blocker:** Kare Engeli
 * **Titanic Life:** Titanik Yaşam
