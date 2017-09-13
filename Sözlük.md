@@ -10,19 +10,24 @@
 * **Asteroid Belt:** Göktaşı Kemeri
 * **Authoritarian:** Otoritercilik
 * **Artisan Troupe:** Zanaatkar Topluluğu
+* **Armada:** Donanma
 * **Ancient Fortress:** Antik Hisar
+* **Barrack:** Kışla
 * **Beryllium:** Berilyum
 * **Benefactress:** Hayırsever
 * **Battlecruiser:** Savaşkruvazörü
 * **Black Hole:** Kara Delik
+* **Buoy:** Düzenek
 * **Contact:** Temas
 * **Celestial:** Kutsal
 * **Cruiser:** Kruvazör
 * **Crystalline:** Kristalize
+* **Crystal Codex:** Kristal Kodeks
 * **Drone:** Dron
 * **Derelict:** Sahipsiz
 * **Dreadnought:** Zırhlı Gemi
 * **Dyson Sphere:** Dyson Küresi
+* **Ecosystem:** Ekosistem
 * **Embrace:** Benimseme
 * **Egalitarian:** Eşitlikçilik
 * **Enigma:** Gizem
@@ -36,6 +41,7 @@
 * **FTL:** IDH
 * **Faster Than Light:** Işıktan Daha Hızlı
 * **Genome:** Genom
+* **Grimacing:** Dalgalanan
 * **Habitability:** Yaşanabilirlik
 * **Hallucinogen:** Halüsönojen
 * **Homeworld:** Başkent
@@ -52,11 +58,13 @@
 * **Matriarch:** Maderşah
 * **Mindless:** Akılsız
 * **Megastructure:** Megayapı
+* **Martial Technologies:** Savaş Teknolojileri
 * **Noral Scan:** Nöral Tarama
 * **Necropsies:** Nekropsiler
 * **Non-Aligned League:** Tarafsızlar Birliği	
 * **Non-Aggression Pact:** Saldırmazlık Paktı
 * **Overlord:** Hükümdar
+* **Olfactory:** Koku İnceleme
 * **Pacifist:** Barışçılık/Barışçı
 * **Pillars of Creation:** Yaratılış Sütunları
 * **Primitives:** İlkel Toplum
@@ -65,6 +73,7 @@
 * **Patron:** Müşteri
 * **Plains:** Düzlükler
 * **Precursor Empire:** Öncü İmparatorluk
+* **Positron:** Pozitron
 * **Purifiers:** Arındırıcılar
 * **Processing Hub:** İşleme Merkezi
 * **Radical:** Radikal
@@ -72,6 +81,7 @@
 * **Retaliatory:** Misilleme
 * **Resettled:** Yeniden yerleştirilmiş
 * **Reptilian:** Sürüngen
+* **Relay:** Röle
 * **Rift:** Geçit
 * **Ringworld:** Halkadünya
 * **Sensor Array:** Sensör Dizisi
