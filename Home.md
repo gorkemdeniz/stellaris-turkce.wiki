@@ -6,7 +6,7 @@
 * Oyunu ve projeyi takip eden oyuncular, aktif bir çeviri yapmasalar bile çeviri sürecini yakından izleyebilir, sürekli güncellenen çeviri dosyalarını test amacıyla her an indirebilir, halihazırda yapılmış olan çevirileri eleştirebilir, öneri sunabilir ve böylece her manada projenin kalitesini yükseltmemize katkıda bulunabilir.   
 * Proje sürecinde kaliteyi korumak amacıyla bir takım ortak lokalizasyon kuralları dışında, katkıda bulunanlar için zorunluluk ve süreklilik şartı yoktur. Bu sayede projeye çok geniş bir kitle uygun olduğu sürece her zaman katkıda bulunabilir.
 
-* **[Lokalizasyon Durumu](http://bit.ly/stellaris-turkce-analiz)**: % 3,62
+* **[Lokalizasyon Durumu](http://bit.ly/stellaris-turkce-analiz)**: % 3,82
 * Projenin **Discord** kanalı: https://discord.gg/6g6XrfS (_Proje Yöneticisine ulaşmak amacıyla_)
 
 ## Nasıl Katkıda Bulunabilirim?
