@@ -25,6 +25,7 @@
 * **Crystal Codex:** Kristal Kodeks
 * **Drone:** Dron
 * **Derelict:** Sahipsiz
+* **Desolate:** Harap Edilmiş
 * **Dreadnought:** Zırhlı Gemi
 * **Dyson Sphere:** Dyson Küresi
 * **Ecosystem:** Ekosistem
@@ -44,6 +45,7 @@
 * **Grimacing:** Dalgalanan
 * **Habitability:** Yaşanabilirlik
 * **Hallucinogen:** Halüsönojen
+* **Humanoid:** İnsansı
 * **Homeworld:** Başkent
 * **Inhibitor:** Önleyici
 * **Infinite Being:** Sonsuz Varlık
@@ -63,6 +65,7 @@
 * **Necropsies:** Nekropsiler
 * **Non-Aligned League:** Tarafsızlar Birliği	
 * **Non-Aggression Pact:** Saldırmazlık Paktı
+* **Noxious:** Zehirli
 * **Overlord:** Hükümdar
 * **Olfactory:** Koku İnceleme
 * **Pacifist:** Barışçılık/Barışçı
@@ -90,6 +93,7 @@
 * **Science Nexus:** Bilim Neksusu
 * **Shroud:** Örtü
 * **Species:** Türler
+* **Sphinx:** Sfenks
 * **Spaceport:** Uzayüssü
 * **Spiritualism:** Tinselcilik
 * **Snare:** Tuzak
@@ -109,6 +113,7 @@
 * **War of Heaven:** Cennetin Savaşı
 * **Woodwind Instrument:** Ahşap Enstrüman
 * **Wraith:** Wraith
+* **Wunderlust:** Yolculuk Tutkusu
 * **Xeno:** Zeno
 * **Xenophobe:** Zenofobi
 * **Xenophile:** Zenofili
