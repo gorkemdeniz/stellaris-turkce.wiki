@@ -12,6 +12,7 @@
 * **Artisan Troupe:** Zanaatkar Topluluğu
 * **Armada:** Donanma
 * **Ancient Fortress:** Antik Hisar
+* **Avian:** Kanatlı
 * **Barrack:** Kışla
 * **Beryllium:** Berilyum
 * **Benefactress:** Hayırsever
