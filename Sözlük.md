@@ -5,6 +5,7 @@
 * **Artificial Intelligence:** Yapay Zeka
 * **AI:** YZ
 * **Asteroid:** Asteroit
+* **Arthropoid:** Eklembacaklı
 * **Agents:** Aracılar
 * **Amoeba:** Amip
 * **Asteroid Belt:** Göktaşı Kemeri
@@ -42,6 +43,7 @@
 * **Federation Association Status:** Federasyon Birliği Statüsü
 * **FTL:** IDH
 * **Faster Than Light:** Işıktan Daha Hızlı
+* **Fungoid:** Mantarsı
 * **Genome:** Genom
 * **Grimacing:** Dalgalanan
 * **Habitability:** Yaşanabilirlik
@@ -61,6 +63,7 @@
 * **Matriarch:** Maderşah
 * **Mindless:** Akılsız
 * **Megastructure:** Megayapı
+* **Molluscoid:** Yumuşakça
 * **Martial Technologies:** Savaş Teknolojileri
 * **Noral Scan:** Nöral Tarama
 * **Necropsies:** Nekropsiler
