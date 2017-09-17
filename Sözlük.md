@@ -79,6 +79,7 @@
 * **Pop:** Pop
 * **Patron:** Müşteri
 * **Plains:** Düzlükler
+* **Plantoid:** Bitkimsi
 * **Precursor Empire:** Öncü İmparatorluk
 * **Positron:** Pozitron
 * **Purifiers:** Arındırıcılar
