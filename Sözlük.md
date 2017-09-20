@@ -122,3 +122,4 @@
 * **Xeno:** Zeno
 * **Xenophobe:** Zenofobi
 * **Xenophile:** Zenofili
+* **Zero Gravity:** Sıfır Yerçekimi
