@@ -1,5 +1,5 @@
 # Stellaris Türkçe Modu
-**Stellaris Türkçe Modu** yakında **Alpha** olarak **Bradbury v1.7.4** versiyonuna uyumlu bir şekilde yayınlanacaktır.
+**Stellaris Türkçe Modu** yakında **Alpha** olarak **v1.8** versiyonuna uyumlu bir şekilde yayınlanacaktır.
 > [@gorkemdeniz](https://github.com/gorkemdeniz): Ne yazık ki uzun bir süredir Türk/Türkçe Paradox Oyunları Topluluklarında Stellaris ile ilgili devamlılık sağlamış veya tamamlanmış bir Türkçe Lokalizasyon çalışması halen yapılamadı. Konu ile ilgili bir Stellaris hayranı olarak bu projeyi başlattığımı duyuruyor, projeyi sürdürme ve denetleme görevini üstlenmiş bulunuyorum.   
 
 * Proje, Github platformu üzerinden Açık Kaynaklı olarak herkesin düzenlemesine ve desteğine açık olacaktır. Projeye destek olmak isteyenler Github sitesine kayıt olarak projenin bir kopyasını bilgisayarına kuracak şekilde Lokalizasyon dosyalarını çevirerek projeye katkıda bulunabilir.   
