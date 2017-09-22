@@ -37,6 +37,7 @@
 * **Enclave:** Topluluk Yerleşimi
 * **Enlighten:** Aydınlatmak
 * **Excavator:** Ekskavatör
+* **Extradimentionals:** Diğerboyutlular
 * **Food:** Gıda
 * **Faction:** Fraksiyon
 * **Fallen Empire:** Antik İmparatorluk
